@@ -1,174 +1,192 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevFest 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <div>
-        <!-- Titolo principale -->
-        <h1>DevFest 2026</h1>
+    <!-- Intestazione con sfondo animato -->
+    <header class="hero">
+        <canvas id="sfondo" aria-hidden="true"></canvas>
 
-        <!-- paragrafo sottostante al titolo -->
-        <p>una giornata dedicata al mondo della tecnologia</p>
+        <div class="contenuto">
+            <!-- Titolo principale -->
+            <h1 id="titolo">DevFest 2026</h1>
+
+            <!-- paragrafo sottostante al titolo -->
+            <p>una giornata dedicata al mondo della tecnologia</p>
+
+            <!-- Inserimento data e citta -->
+            <strong>Sabato 12 dicembre 2026 ─ ─ Milano</strong>
+
+            <!-- Conto alla rovescia (riempito da script.js) -->
+            <div id="countdown" class="countdown" hidden>
+                <div><span data-unita="giorni">0</span><small>giorni</small></div>
+                <div><span data-unita="ore">00</span><small>ore</small></div>
+                <div><span data-unita="minuti">00</span><small>minuti</small></div>
+                <div><span data-unita="secondi">00</span><small>secondi</small></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
 
         <!-- Galleria con le 3 foto -->
-         <div>
-        <img src="img/keynote.jpg" alt="Prima immagine" width="300" height="200">
-        <img src="img/laboratorio.jpg" alt="Seconda immagine" width="300" height="200">
-        <img src="img/sala-conferenze.jpg" alt="Terza immagine" width="300" height="200">
+        <section class="contenuto galleria galleria-tre">
+            <img src="img/keynote.jpg" alt="Relatrice sul palco durante il keynote">
+            <img src="img/laboratorio.jpg" alt="Gruppo al lavoro attorno a un tavolo">
+            <img src="img/sala-conferenze.jpg" alt="Pubblico che entra nella sala conferenze">
+        </section>
+
+        <!-- Inizio secondo paragrafo -->
+        <section class="contenuto sezione">
+            <!-- Inserimento titolo -->
+            <h2>Programma della giornata</h2>
+
+            <!-- Inserimento tabella -->
+            <table class="programma">
+                <tr>
+                    <th>Orario</th>
+                    <th>Attività</th>
+                    <th>Sala</th>
+                </tr>
+                <tr>
+                    <td>9:00</td>
+                    <td>Kenyote di apertura</td>
+                    <td>Main Stage</td>
+                </tr>
+                <tr>
+                    <td>9:00</td>
+                    <td>Introduzione al web</td>
+                    <td>Sala A</td>
+                </tr>
+                <tr>
+                    <td>14:00</td>
+                    <td>Workoshop Di Html</td>
+                    <td>Sala B</td>
+                </tr>
+                <tr>
+                    <td>16:00</td>
+                    <td>Intelligenza Artificiale</td>
+                    <td>Main Stage</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Checklist e budget affiancati -->
+        <div class="contenuto sezione due-colonne">
+
+            <!-- Inserimento 3 paragrafo -->
+            <section class="pannello">
+                <!-- Inserimento titolo -->
+                <h2>La mia checklist</h2>
+
+                <!-- Inserimento lista: script.js trasforma ✓ e ✗ in caselle cliccabili -->
+                <ul id="checklist">
+                    <li>Acquistare il biglietto ✓</li>
+                    <li>Prenotare il treno ✓</li>
+                    <li>preparare il computer ✗</li>
+                    <li>Iscriversi al workshop ✗</li>
+                </ul>
+            </section>
+
+            <!-- Inserimento 4 paragrafo -->
+            <section class="pannello">
+                <h2>Budget Previsto</h2>
+
+                <table class="budget">
+                    <tr>
+                        <th>Descrzione</th>
+                        <th>Costo</th>
+                    </tr>
+                    <tr>
+                        <td>Biglietto evento</td>
+                        <td>35 €</td>
+                    </tr>
+                    <tr>
+                        <td>Trasporto</td>
+                        <td>20 €</td>
+                    </tr>
+                    <tr>
+                        <td>Pranzo</td>
+                        <td>15 €</td>
+                    </tr>
+                    <tr class="totale">
+                        <th>Totale</th>
+                        <th id="totale">70€</th>
+                    </tr>
+                </table>
+            </section>
         </div>
 
-        <!-- Inserimento data e citta --> 
-        <br><strong> Sabato 12 dicembre 2026 ─ ─ Milano</strong>
-    </div>
+        <!-- Inserimento 5 paragrafo -->
+        <section class="contenuto sezione">
+            <h2>Informazioni Utili</h2>
 
-    <hr>
-    
+            <div class="tre-colonne">
+                <div>
+                    <h3>Cosa Portare</h3>
+                    <ul>
+                        <li>Computer portatile</li>
+                        <li>Caricabatterie</li>
+                        <li>Documento Di Identita</li>
+                    </ul>
+                </div>
 
-    <!-- Inizio secondo paragrafo --> 
-    <div>
+                <div>
+                    <h3>Argomenti della conferenza</h3>
+                    <ul>
+                        <li>Web Developement</li>
+                        <li>Intelligenza artificiale</li>
+                        <li>Cybersecurity</li>
+                    </ul>
+                </div>
 
-        <!-- Inserimento titolo --> 
+                <div>
+                    <h3>Risore Per Prepararsi</h3>
+                    <ul>
+                        <li><a href="https://developer.mozilla.org/en-US/">MDN Web Docs</a></li>
+                        <li><a href="https://github.com/">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
 
-        <h1>Programma della giornata</h1>
+        <!-- Inserimento 6 paragrafo -->
+        <section class="contenuto sezione">
+            <h2>Immagini dell evento</h2>
 
-        <!-- Inserimento tabella -->
-         
-        <table>
-            <tr>
-                <th>Orario</th>
-                <th>Attività</th>
-                <th>Sala</th>
-            </tr>
-            <tr>
-                <td>9:00</td>
-                <td>Kenyote di apertura</td>
-                <td>Main Stage</td>
-            </tr>
-            <tr>
-                <td>9:00</td>
-                <td>Introduzione al web</td>
-                <td>Sala A</td>
-            </tr>
-            <tr>
-                <td>14:00</td>
-                <td>Workoshop Di Html</td>
-                <td>Sala B</td>
-            </tr>
-            <tr>
-                <td>16:00</td>
-                <td>Intelligenza Artificiale</td>
-                <td>Main Stage</td>
-            </tr>
-        </table>
-        <hr>
-    </div>
+            <div class="galleria galleria-due">
+                <img src="img/networking.jpg" alt="Partecipanti che chiacchierano durante la pausa">
+                <img src="img/workshop.jpg" alt="Workshop pratico di HTML">
+            </div>
+        </section>
+    </main>
 
+    <!-- Note finali -->
+    <footer class="contenuto note">
+        <p>Pagina Realizata Da Francesco Di Carlo</p>
+        <p>Evento immaginario Realizzato a scopo didattico.Illusatrazioni generate con IA </p>
+    </footer>
 
-    <!-- Inserimento 3 paragrafo -->
-    
-    <div>
-        <!-- Inserimento titolo -->
+    <!-- Finestra per ingrandire le foto (usata da script.js) -->
+    <dialog id="visore" aria-label="Foto ingrandita">
+        <img src="img/keynote.jpg" alt="">
+        <div class="comandi">
+            <button type="button" data-azione="precedente">Precedente</button>
+            <button type="button" data-azione="successiva">Successiva</button>
+            <button type="button" data-azione="chiudi">Chiudi</button>
+        </div>
+    </dialog>
 
-        <h1>La mia checklist</h1>
-
-
-
-        <!-- Inserimento lista -->
-
-        <ul>
-            <li>Acquistare il biglietto ✓</li>
-            <li>Prenotare il treno ✓</li>
-            <li>preparare il computer ✗</li>
-            <li>Iscriversi al workshop ✗</li>
-        </ul>
-    </div>
-
-    <hr>
-
-
-    <!-- Inserimento 4 paragrafo -->
-
-
-    <div>
-
-    <h1>Budget Previsto</h1>
-
-    <table>
-        <tr>
-            <th>Descrzione</th>
-            <th>Costo</th>
-        </tr>
-        <tr>
-            <td>Biglietto evento</td>
-           <td>35 €</td>
-        </tr>
-        <tr>
-            <td>Trasporto</td>
-            <td>20 €</td>
-        </tr>
-        <tr>
-            <td>Pranzo</td>
-            <td>15 €</td>
-        </tr>
-        <th>Totale</th>
-        <th>70€</th>
-    </table>
-
-    <hr>
-    </div>
-
-
-
-
-     <!-- Inserimento 5 paragrafo -->
-
-    <div>
-
-        <h1>Informazioni Utili</h1>
-
-        <h3>Cosa Portare</h3>
-        <ul>
-            <li>Computer portatile</li>
-            <li>Caricabatterie</li>
-            <li>Documento Di Identita</li>
-        </ul>
-
-        <h3>Argomenti della conferenza</h3>
-
-        <ul>
-            <li>Web Developement</li>
-            <li>Intelligenza artificiale</li>
-            <li>Cybersecurity</li>
-        </ul>
-
-        <h3>Risore Per Prepararsi</h3>
-
-        <ul>
-            <li><a href="https://developer.mozilla.org/en-US/">MDN Web Docs</a></li>
-            <li><a href="https://github.com/">GitHub</a></li>
-        </ul>
-    <hr>
-
-
-            <!-- Inserimento 6 paragrafo -->
-         
-    <div>
-        <h1>Immagini dell evento</h1>
-
-        <img src="img/networking.jpg" alt="Prima immagine" width="300" height="200">
-        <img src="img/workshop.jpg" alt="Seconda immagine" width="300" height="200">
-   
-        <hr>
-   </div>
-
-  <p>Pagina Realizata Da Francesco Di Carlo</p>
-   <p>Evento immaginario Realizzato a scopo didattico.Illusatrazioni generate con IA </p>
-
+    <script src="script.js" defer></script>
 </body>
 
-</html> 
+</html>
